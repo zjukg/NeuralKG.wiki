@@ -2,8 +2,6 @@
 ## LLM+Tools
 ### Fine-tuning LLMs to use tools.
 
----
-
 - **Webgpt: Browser-assisted question-answering with human feedback**. Preprint 2023 [[pdf](https://arxiv.org/abs/2112.09332)] [[blog](https://openai.com/research/webgpt)]
 
   *Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina Kim, Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders, Xu Jiang, Karl Cobbe, Tyna Eloundou, Gretchen Krueger, Kevin Button, Matthew Knight, Benjamin Chess, John Schulman*
@@ -29,8 +27,6 @@
   Annotation: learns an embedding tool as a token (“toolken”) in **llama 30B**
 
 ### In-context learning for tools.
-
----
 
 - **Program of thoughts prompting: Disentangling computation from reasoning for numerical reasoning tasks.** Preprint 2022 [[pdf](https://arxiv.org/abs/2211.12588)]
 

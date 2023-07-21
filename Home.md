@@ -25,7 +25,7 @@ Following are models included or planed to be included in NeuralKG
 - [x] SEGNN
 - [ ] DPMPN: Dynamically pruned message passing networks for large-scale knowledge graph reasoning. ICLR 2020.
 - [ ] DisenKGAT: Knowledge Graph Embedding with Disentangled Graph Attention Network. CIKM 2021. 
-- [ ] NBFNet: Neural bellman- ford networks: A general graph neural network framework for link prediction. NeurIPS 2021. 
+- [ ] NBFNet: Neural bellmanford networks: A general graph neural network framework for link prediction. NeurIPS 2021. 
 - [ ] RED-GNN: Knowledge graph reasoning with relational digraph. WWW2022
 
 ## Rule-KGE
@@ -42,5 +42,4 @@ Following are models included or planed to be included in NeuralKG
 - [ ] TACT: Topology-aware correlations between relations for inductive link prediction in knowledge graphs. AAAI 2022
 - [ ] ConGLR: Incorporating Context Graph with Logical Reasoning for Inductive Relation Prediction. SIGIR 2022
 - [ ] Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. IJCAI 2022
-- [ ] Relational message passing for knowledge graph completion. KDD 2021
-- [ ] Neural bellman- ford networks: A general graph neural network framework for link prediction. 
+- [ ] PathCon: Relational message passing for knowledge graph completion. KDD 2021
